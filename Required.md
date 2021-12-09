@@ -6,8 +6,8 @@
 
 
 ### Required If
-     - required_if:anotherfield
-       - The field under validation must be present and not empty if the anotherfield field is exist and equal to any value.
+   - required_if:anotherfield
+      - The field under validation must be present and not empty if the anotherfield field is exist and equal to any value.
 
 ### Required Unless
   - required_unless:anotherfield
