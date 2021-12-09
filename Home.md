@@ -10,10 +10,10 @@ data = {
 rules = { 
     "first_name": ["required", "string", "max:128"] 
 }
-```
 
 PyValidation(data, rules).make()
 
+```
 if it has error:
 ```
 {
