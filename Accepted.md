@@ -32,9 +32,13 @@ validate = PyValidation.PyValidation(data, rules).make()
 it returns :
 ```
 {
-   'accept_6': ['The accept_6 must be accepted.'],
-   'accept_7': ['The accept_7 must be accepted.'],
-   'accept_8': ['The accept_8 must be accepted.']
+ 
+ 'failed': True,
+  
+  'errors': {
+     'accept_6': ['The accept_6 must be accepted.'],
+     'accept_7': ['The accept_7 must be accepted.'],
+     'accept_8': ['The accept_8 must be accepted.']
+    },
 }
-
 ```
