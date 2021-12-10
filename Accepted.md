@@ -26,7 +26,7 @@ rules = {
      "accept_8": ["required", "accepted"],
 }
 
-validate = PyValidation.make(data, rules)
+validate = PyValidations.make(data, rules)
 
 ```
 it returns :
