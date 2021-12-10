@@ -1,4 +1,4 @@
-# Welcome to the PyValidation wiki!
+# Welcome to the PyValidations wiki!
 
 ### How To use
 
