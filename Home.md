@@ -21,10 +21,10 @@ if it has error:
 
 ```python
 {
-  errors: {
-     first_name: ["Error Message" , "Error Message"]
+  "errors": {
+     "first_name": ["Error Message" , "Error Message"]
   }, 
-  failed: true
+  "failed": True
 }
 ```
 
@@ -32,7 +32,7 @@ Or if it hasn't error :
 
 ```python    
 {
-   errors: {}, 
-   failed: false
+   "errors": {}, 
+   "failed": False
 }
 ```
