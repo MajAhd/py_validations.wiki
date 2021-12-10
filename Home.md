@@ -13,7 +13,7 @@ rules = {
     "first_name": ["required", "string", "max:128"] 
 }
 
-PyValidations(data, rules).make()
+PyValidations.make(data, rules)
 
 ```
 
