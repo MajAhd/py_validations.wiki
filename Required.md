@@ -4,6 +4,36 @@
     - The value is null.
     - The value is an empty string.
 
+***
+```python
+data = {
+  "name_1": "Majid",
+  "name_2": "",
+  "name_3": None,
+}
+
+rules = {
+  "name_1": ["required"],
+  "name_2": ["required"],
+   "name_3": ["required"],
+}
+
+validate = PyValidations.make(data, rules)
+```
+and result is:
+
+```python 
+{
+  'failed': True,
+   "errors": {
+       'name_2': ['The name_2 field is required.'],
+       'name_3': ['The name_3 field is required.']
+   }
+}
+```
+***
+
+# under developed
 
 ### Required If
    - required_if:anotherfield
