@@ -19,3 +19,24 @@
 - The field under validation must be an IPv6 address.
 
 ***
+
+```python
+data = {
+  "email": "example@gmail.com",
+  "url": "http://google.com",
+  "ip": "192.168.1.1",
+  "ipv4": "192.168.1.1",
+  "ipv6": "2001:0db8:85a3:0000:0000:8a2e:0370:7334"
+}
+
+rules = {
+  "email": ["required", "email"],
+  "url": ["required", "url"],
+  "ip": ["required", "ip"],
+  "ipv4": ["required", "ipv4"],
+  "ipv6": ["required", "ipv6"],
+}
+
+validate = PyValidations.make(data, rules)
+```
+
