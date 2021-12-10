@@ -3,7 +3,7 @@
 - The field under validation must be "yes", "on", 1, or "true" . This is useful for validating "Terms of Service"
   acceptance or similar fields.
 
-```
+```python
 data = {
     "accept_1": "on",
     "accept_2": "yes",
@@ -26,11 +26,12 @@ rules = {
      "accept_8": ["required", "accepted"],
 }
 
-validate = PyValidation.PyValidation(data, rules).make()
+validate = PyValidation.make(data, rules)
 
 ```
 it returns :
-```
+
+```python
 {
  
  'failed': True,
