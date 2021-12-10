@@ -23,7 +23,7 @@ name passed because is empty but number return error because not null and wrong 
 {
   "failed": True,
   "errors": {
-    'number_2': ['The number_2 must be a number.']
+    'number': ['The number must be a number.']
   }
 }
 ```
