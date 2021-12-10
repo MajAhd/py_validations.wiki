@@ -2,7 +2,9 @@
 
 ### How To use
 
-```
+```python
+import pyvalidations as PyValidations
+
 data = {
     "first_name": "Majid"
 }
@@ -11,20 +13,24 @@ rules = {
     "first_name": ["required", "string", "max:128"] 
 }
 
-PyValidation(data, rules).make()
+PyValidations(data, rules).make()
 
 ```
+
 if it has error:
-```
+
+```python
 {
   errors: {
-     name: ["Error Message" , "Error Message"]
+     first_name: ["Error Message" , "Error Message"]
   }, 
   failed: true
 }
 ```
+
 Or if it hasn't error :
-```    
+
+```python    
 {
    errors: {}, 
    failed: false
