@@ -15,3 +15,23 @@
 ### end_with:foo
 
 - The field under validation must end with the given values
+
+
+```python
+data = {
+     "name": "John Doe",
+     "user_name": "John_007",
+     "start_code": "G123other_string",
+     "end_code": "other_stringG123"
+}
+
+rules = {
+     "name": ["required", "alpha"],
+     "user_name": ["required", "string"],
+     "start_code": ["required", "start_with:G123"],
+     "end_code": ["required", "end_with:G123"],
+}
+
+validate = PyValidation.make(data, rules)
+
+```
