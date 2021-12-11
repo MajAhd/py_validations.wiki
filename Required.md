@@ -55,6 +55,20 @@ validate = PyValidations.make(data, rules)
   - required_unless:anotherfield
      - The field under validation must be present and not empty unless the anotherfield is Not Exist or be null or empty or "" value.
 
+```python
+data = {
+  "email": "",
+  "phone": "123345665",  ---> if email not exist or has null or "" value the phone field is required
+}
+
+rules = {
+   "email": ["nullable", "email"],
+   "phone": ["required_unless:email", "numeric"],
+}
+
+validate = PyValidations.make(data, rules)
+
+```
 ### Required with
   - required_with:foo,bar,...
     - The field under validation must be present and not empty only if any of the other specified fields are present and not empty.
