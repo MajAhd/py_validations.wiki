@@ -96,7 +96,7 @@ validate = PyValidations.make(data, rules)
 data = {
   "email": "",
   "phone": "",
-  "user_name": "John",
+  "user_name": "John",  ---> if email and phone not exist or have null or "" value the user_name field is required
 }
 
 rules = {
