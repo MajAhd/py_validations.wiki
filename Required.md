@@ -72,7 +72,22 @@ validate = PyValidations.make(data, rules)
 ### Required with
   - required_with:foo,bar,...
     - The field under validation must be present and not empty only if any of the other specified fields are present and not empty.
+```python
+data = {
+   "first_name": "",
+   "last_name": "Ahmaditabar",
+   "age": "33",
+}
 
+rules = {
+    "first_name": ["nullable", "alpha"],
+     "last_name": ["required_if:first_name", "alpha"],
+     "age": ["required_with:first_name,last_name", "numeric"],
+}
+
+validate = PyValidations.make(data, rules)
+
+```
 ### Required Without
   - required_without:foo,bar,...
     - The field under validation must be present and not empty only when any of the other specified fields are empty or not present.
