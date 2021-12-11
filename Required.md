@@ -75,8 +75,8 @@ validate = PyValidations.make(data, rules)
 ```python
 data = {
    "first_name": "",
-   "last_name": "Ahmaditabar",
-   "age": "33",
+   "last_name": "Ahmaditabar",  -->required if first_name is exist or not empty
+   "age": "33",   -->required if first_name,last_name are exist and not empty
 }
 
 rules = {
