@@ -33,8 +33,6 @@ and result is:
 ```
 ***
 
-# under developed
-
 ### Required If
    - required_if:anotherfield
       - The field under validation must be present and not empty if the anotherfield field is exist and equal to any value.
