@@ -91,3 +91,19 @@ validate = PyValidations.make(data, rules)
 ### Required Without
   - required_without:foo,bar,...
     - The field under validation must be present and not empty only when all of the other specified fields are empty or not present.
+
+```python
+data = {
+  "email": "",
+  "phone": "",
+  "user_name": "John",
+}
+
+rules = {
+  "email": ["nullable", "email"],
+  "phone": ["nullable", "numeric"],
+  "user_name": ["required_without:email,phone", "string"],
+}
+
+validate = PyValidations.make(data, rules)
+```
