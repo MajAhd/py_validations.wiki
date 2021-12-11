@@ -38,7 +38,19 @@ and result is:
 ### Required If
    - required_if:anotherfield
       - The field under validation must be present and not empty if the anotherfield field is exist and equal to any value.
+```python
 
+data = {
+   "first_name": "Majid",
+    "last_name": "Ahmaditabar", ---> if first_name exist and has value last_name field is required and will validate
+}
+rules = {
+    "first_name": ["nullable", "alpha"],
+    "last_name": ["required_if:first_name", "alpha"],
+}
+
+validate = PyValidations.make(data, rules)
+```
 ### Required Unless
   - required_unless:anotherfield
      - The field under validation must be present and not empty unless the anotherfield is Not Exist or be null or empty or "" value.
