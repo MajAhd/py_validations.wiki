@@ -17,5 +17,7 @@ validate = PyValidations.make(data, rules)
 - ❌  file     :  doesn't work with Flask `request.files`
 - ❌  min_size :  doesn't work with Flask `request.files`
 - ❌  max_size : doesn't work with Flask `request.files`
+  - set Flask file upload max size:  `app.config['MAX_CONTENT_LENGTH'] = 2024 `
+
 - ✅  mime_types :  works with Flask `request.files["avatar"].filename`
 - ✅  mimes : works with Flask `request.files["avatar"].filename`
