@@ -40,7 +40,7 @@ and result is:
 
 data = {
    "first_name": "Majid",
-    "last_name": "Ahmaditabar", ---> if first_name exist and has value last_name field is required and will validate
+    "last_name": "Ahmaditabar",  #--> if first_name exist and has value last_name field is required and will validate
 }
 rules = {
     "first_name": ["nullable", "alpha"],
@@ -56,7 +56,7 @@ validate = PyValidations.make(data, rules)
 ```python
 data = {
   "email": "",
-  "phone": "123345665",  ---> if email not exist or has null or "" value the phone field is required
+  "phone": "123345665",  #--> if email not exist or has null or "" value the phone field is required
 }
 
 rules = {
@@ -73,8 +73,8 @@ validate = PyValidations.make(data, rules)
 ```python
 data = {
    "first_name": "",
-   "last_name": "Ahmaditabar",  -->required if first_name is exist and not empty
-   "age": "33",   -->required if first_name,last_name are exist and not empty
+   "last_name": "Ahmaditabar",  #-->required if first_name is exist and not empty
+   "age": "33",   #-->required if first_name,last_name are exist and not empty
 }
 
 rules = {
@@ -94,7 +94,7 @@ validate = PyValidations.make(data, rules)
 data = {
   "email": "",
   "phone": "",
-  "user_name": "John",  ---> if email and phone not exist or have null or "" value the user_name field is required
+  "user_name": "John",  #--> if email and phone not exist or have null or "" value the user_name field is required
 }
 
 rules = {
