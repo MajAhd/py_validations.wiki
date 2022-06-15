@@ -16,7 +16,6 @@ rules = {
 PyValidations.make(data, rules)
 
 # you can choice "de" to use Deutsch language
-
 PyValidations.make(data, rules , "de")
 
 ```
