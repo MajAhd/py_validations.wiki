@@ -12,8 +12,12 @@ data = {
 rules = { 
     "first_name": ["required", "string", "max:128"] 
 }
-
+# by default return messaged in English  
 PyValidations.make(data, rules)
+
+# you can choice "de" to use Deutsch language
+
+PyValidations.make(data, rules , "de")
 
 ```
 
