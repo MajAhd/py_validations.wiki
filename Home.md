@@ -12,7 +12,7 @@ data = {
 rules = { 
     "first_name": ["required", "string", "max:128"] 
 }
-# by default return messaged in English  
+# by default return messages in English  
 PyValidations.make(data, rules)
 
 # Set parameter "de" and get error messages in Deutsch language
