@@ -15,7 +15,7 @@ rules = {
 # by default return messages in English  
 PyValidations.make(data, rules)
 
-# Set parameter "de" and get error messages in Deutsch language
+# get error messages in Deutsch language
 PyValidations.make(data, rules , "de")
 
 ```
