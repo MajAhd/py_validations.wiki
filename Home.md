@@ -18,6 +18,10 @@ PyValidations.make(data, rules)
 # get error messages in Deutsch language
 PyValidations.make(data, rules , "de")
 
+# get error messages in Farsi language
+PyValidations.make(data, rules , "fa")
+
+
 ```
 
 if it has error:
